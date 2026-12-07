@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Generator Skill</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="kotak-mesin">
+        <h1>Generator Skill Unik</h1>
+
+        <p>
+            Masukkan namamu untuk melihat skill tersembunyimu!
+        </p>
+
+        <input
+            type="text"
+            id="namalnput"
+            placeholder="Ketik namamu..."sssssssssssss
+        >
+
+        <button onclick="cekSkill()">
+            Cek Sekarang!
+        </button>
+
+        <h2 id="hasilSkill">
+            Skill belum terdeteksi...
+        </h2>
+        <img
+        id="fotoSkill"
+        src="https://placehold.co/200x200?text=?"
+        width="400"
+        >
+    </div>
+
+    <script>
+        function cekSkill() {
+            let nama = document.getElementById("namalnput").value;
+
+            let daftarSkill = [
+                "Tendangan Jumpa Fnas",
+                "Pace Vario",
+                "Radar Wifi",
+                "Aroma Bensin",
+                "Rayap Besi",
+            ];
+            let daftarGambar = [
+                "https://i.pinimg.com/736x/4f/c2/45/4fc2457135e43faf54ab091dc453bc96.jpg",
+                "https://i.pinimg.com/736x/6f/cc/9f/6fcc9ff52c19c25548f8c37635ad0917.jpg",
+                "https://i.pinimg.com/736x/b9/a1/ae/b9a1ae7c0d5af2e82ba6cfebc9ad8fd1.jpg",
+                "https://i.pinimg.com/736x/b0/ab/3c/b0ab3c44da93d0ee1232e46dcf53ebf4.jpg",
+                "https://i.pinimg.com/736x/80/f7/96/80f796834556669f3f83580158b5e5ed.jpg",
+            ]
+
+            let acak = Math.floor(Math.random() * daftarSkill.length);
+
+            let skillPilihan = daftarSkill[acak];
+            let gambarPilihan = daftarGambar[acak];
+
+            document.getElementById("hasilSkill").innerText =
+                nama + ", skill unikmu: " + skillPilihan;
+                document.getElementById("fotoSkill").src = gambarPilihan;
+        }
+    </script>
+
+</body>
+</html>
